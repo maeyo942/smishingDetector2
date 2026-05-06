@@ -1,0 +1,6 @@
+com.smishing.detector.test.app-jetified-core-1.5.0-0 /home/yohanajr/.gradle/caches/transforms-3/1ea189953ae42253e7bcb004e3101252/transformed/jetified-core-1.5.0/res
+com.smishing.detector.test.app-jetified-annotation-experimental-1.3.0-1 /home/yohanajr/.gradle/caches/transforms-3/55ad8ab1556954c38d621789326c4ac1/transformed/jetified-annotation-experimental-1.3.0/res
+com.smishing.detector.test.app-androidTest-2 /home/yohanajr/Documents/all/SmishingDetector2/app/build/generated/res/resValues/androidTest/debug
+com.smishing.detector.test.app-mergeDebugAndroidTestResources-3 /home/yohanajr/Documents/all/SmishingDetector2/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.smishing.detector.test.app-mergeDebugAndroidTestResources-4 /home/yohanajr/Documents/all/SmishingDetector2/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.smishing.detector.test.app-merged_res-5 /home/yohanajr/Documents/all/SmishingDetector2/app/build/intermediates/merged_res/debugAndroidTest

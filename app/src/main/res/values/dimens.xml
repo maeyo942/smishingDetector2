@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">24dp</dimen>
+    <dimen name="space_xxl">32dp</dimen>
+
+    <!-- Card -->
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_padding">18dp</dimen>
+
+    <!-- Badge -->
+    <dimen name="badge_radius">20dp</dimen>
+    <dimen name="badge_padding_h">10dp</dimen>
+    <dimen name="badge_padding_v">4dp</dimen>
+
+    <!-- Status indicator -->
+    <dimen name="indicator_width">4dp</dimen>
+
+    <!-- Header -->
+    <dimen name="stat_number_size">28sp</dimen>
+    <dimen name="stat_label_size">11sp</dimen>
+    <dimen name="chip_height">36dp</dimen>
+
+    <!-- Progress bar -->
+    <dimen name="progress_height">10dp</dimen>
+    <dimen name="progress_radius">8dp</dimen>
+
+    <!-- Splash -->
+    <dimen name="splash_icon_size">80dp</dimen>
+    <dimen name="splash_title_size">28sp</dimen>
+    <dimen name="splash_subtitle_size">15sp</dimen>
+
+    <!-- Settings -->
+    <dimen name="settings_icon_size">22dp</dimen>
+</resources>

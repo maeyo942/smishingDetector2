@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_splash.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/item_message.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/item_message.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_onboarding.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "com.smishing.detector.app-mergeDebugResources-43:/layout/activity_main.xml",
+        "source": "com.smishing.detector.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_settings.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/dialog_about.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/dialog_about.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/item_onboarding_page.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/item_onboarding_page.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_statistics.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_statistics.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/item_education_guide.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/item_education_guide.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/item_onboarding_feature.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/item_onboarding_feature.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_education.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_education.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_message_detail.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_message_detail.xml"
+    },
+    {
+        "merged": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-mergeDebugResources-43:/layout/activity_main.xml",
+        "source": "/home/yohanajr/.gradle/daemon/8.4/com.smishing.detector.app-main-46:/layout/activity_main.xml"
+    }
+]

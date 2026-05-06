@@ -1,0 +1,4 @@
+-keep class com.smishing.detector.model.** { *; }
+-keep class com.smishing.detector.data.** { *; }
+-keepattributes *Annotation*
+-dontwarn com.google.gson.**

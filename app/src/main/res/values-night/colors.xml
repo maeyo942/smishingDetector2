@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary palette — deep navy (dark variant) -->
+    <color name="primary">#1B2A4A</color>
+    <color name="primary_dark">#0A1220</color>
+    <color name="primary_light">#2C3E6B</color>
+    <color name="primary_surface">#1A2238</color>
+
+    <!-- Accent -->
+    <color name="accent">#7986CB</color>
+    <color name="accent_light">#9FA8DA</color>
+
+    <!-- Semantic — scam / danger -->
+    <color name="scam_red">#EF5350</color>
+    <color name="scam_red_dark">#C62828</color>
+    <color name="scam_red_light">#EF9A9A</color>
+    <color name="scam_red_surface">#2C1515</color>
+    <color name="scam_red_badge">#3D1A1A</color>
+    <color name="scam_progress_track">#3D2222</color>
+
+    <!-- Semantic — safe / success -->
+    <color name="safe_green">#26A69A</color>
+    <color name="safe_green_dark">#00897B</color>
+    <color name="safe_green_light">#80CBC4</color>
+    <color name="safe_green_surface">#152625</color>
+    <color name="safe_green_badge">#1A3331</color>
+    <color name="safe_progress_track">#1E3332</color>
+
+    <!-- Neutral surfaces -->
+    <color name="background">#0F1318</color>
+    <color name="surface">#1A1E26</color>
+    <color name="surface_variant">#252A33</color>
+    <color name="divider">#2A303A</color>
+
+    <!-- Text hierarchy -->
+    <color name="text_primary">#E8EAF0</color>
+    <color name="text_secondary">#9EA3B0</color>
+    <color name="text_hint">#5E6370</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_primary_muted">#8898B8</color>
+
+    <!-- Header gradient endpoints -->
+    <color name="gradient_start">#0A1220</color>
+    <color name="gradient_end">#151E30</color>
+
+    <!-- Stats area -->
+    <color name="stat_divider">#2C3E6B</color>
+
+    <!-- Chip states -->
+    <color name="chip_selected_bg">#FFFFFF</color>
+    <color name="chip_selected_text">#0F1318</color>
+    <color name="chip_default_bg">#00FFFFFF</color>
+    <color name="chip_default_text">#8898B8</color>
+    <color name="chip_default_stroke">#2C3E6B</color>
+
+    <!-- Misc -->
+    <color name="white">#FFFFFF</color>
+    <color name="ripple_light">#22FFFFFF</color>
+    <color name="ripple_dark">#18FFFFFF</color>
+    <color name="card_stroke_scam">#5C2020</color>
+    <color name="card_stroke_safe">#1E4A44</color>
+
+    <!-- Status indicator bar -->
+    <color name="indicator_scam">#EF5350</color>
+    <color name="indicator_safe">#26A69A</color>
+
+    <!-- Quarantine -->
+    <color name="quarantine_red">#D32F2F</color>
+    <color name="quarantine_bg">#2C1515</color>
+    <color name="quarantine_stroke">#5C2020</color>
+
+</resources>

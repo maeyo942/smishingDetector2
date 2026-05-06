@@ -1,0 +1,160 @@
+<resources>
+    <string name="app_name">SmishGuard</string>
+    <string name="notification_channel_name">Smishing Alerts</string>
+    <string name="notification_channel_desc">Alerts when a smishing SMS is detected</string>
+
+    <!-- Toolbar -->
+    <string name="toolbar_title">SmishGuard</string>
+
+    <!-- Stats -->
+    <string name="stat_total_label">Scanned</string>
+    <string name="stat_scam_label">Threats</string>
+    <string name="stat_safe_label">Safe</string>
+    <string name="stat_blocked_label">Blocked</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_scam">Threats</string>
+    <string name="filter_safe">Safe</string>
+    <string name="filter_quarantine">Blocked</string>
+
+    <!-- Empty state -->
+    <string name="empty_title">SmishGuard Active</string>
+    <string name="empty_description">Incoming SMS messages will appear here after being automatically scanned for threats in Swahili, English, and French.</string>
+
+    <!-- Message card -->
+    <string name="badge_scam">THREAT</string>
+    <string name="badge_safe">SAFE</string>
+    <string name="badge_quarantine">BLOCKED</string>
+    <string name="confidence_scam">%d%% threat confidence</string>
+    <string name="confidence_safe">%d%% safe confidence</string>
+    <string name="confidence_quarantine">%d%% threat — quarantined</string>
+
+    <!-- Detail screen -->
+    <string name="detail_scam_title">Threat Detected</string>
+    <string name="detail_safe_title">Safe Message</string>
+    <string name="verdict_scam">SMISHING THREAT</string>
+    <string name="verdict_safe">VERIFIED SAFE</string>
+    <string name="verdict_scam_desc">This message has been identified as a smishing attempt. Do not click links, call numbers, or send money.</string>
+    <string name="verdict_safe_desc">This message appears legitimate. Always stay cautious with unexpected messages from unknown senders.</string>
+    <string name="label_confidence">CONFIDENCE SCORE</string>
+    <string name="label_scam_confidence">Threat Confidence</string>
+    <string name="label_safe_confidence">Safe Confidence</string>
+    <string name="label_from">FROM</string>
+    <string name="label_received">RECEIVED</string>
+    <string name="label_message">MESSAGE CONTENT</string>
+    <string name="label_language">LANGUAGE DETECTED</string>
+    <string name="action_report">Report this message</string>
+    <string name="action_release_quarantine">Release from Quarantine</string>
+    <string name="quarantine_banner_text">This message was automatically quarantined due to very high threat confidence.</string>
+
+    <!-- Menu -->
+    <string name="action_clear">Clear History</string>
+    <string name="action_about">About</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_search">Search</string>
+    <string name="action_statistics">Statistics</string>
+    <string name="action_education">Scam Awareness</string>
+
+    <!-- Dialogs -->
+    <string name="perm_title">SMS Permission Required</string>
+    <string name="perm_message">SmishGuard needs SMS access to scan incoming messages and protect you from phishing attacks.</string>
+    <string name="perm_grant">Grant Access</string>
+    <string name="perm_cancel">Not Now</string>
+    <string name="clear_title">Clear Scan History</string>
+    <string name="clear_message">This will permanently remove all scanned messages from the app. Your actual SMS inbox is not affected.</string>
+    <string name="clear_confirm">Clear All</string>
+    <string name="clear_cancel">Cancel</string>
+    <string name="deleted_message">Message removed</string>
+
+    <!-- About -->
+    <string name="about_title">About SmishGuard</string>
+    <string name="about_version">Version 2.0</string>
+    <string name="about_description">Multilingual on-device ML-powered SMS threat detection. Analyzes incoming messages in real-time using TF-IDF and logistic regression to identify smishing attacks in Swahili, English, and French.</string>
+    <string name="about_model_info">Model: TF-IDF + Logistic Regression\nAccuracy: 99.1%\nLanguages: 🇹🇿 Swahili · 🇬🇧 English · 🇫🇷 French\nInference: On-device, no internet required</string>
+    <string name="about_dismiss">Got it</string>
+
+    <!-- Notifications -->
+    <string name="notif_scam_title">⚠️ Smishing Threat Detected</string>
+    <string name="notif_safe_title">✅ Safe SMS Verified</string>
+    <string name="notif_fg_title">SmishGuard Active</string>
+    <string name="notif_fg_text">Monitoring incoming SMS for threats in 3 languages</string>
+    <string name="notif_view_details">View Details</string>
+
+    <!-- Splash screen -->
+    <string name="splash_tagline">Multilingual SMS threat protection</string>
+    <string name="splash_loading">Initializing detection engine…</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_page1_title">Welcome to\nSmishGuard</string>
+    <string name="onboard_page1_desc">AI-powered protection against SMS phishing attacks. Your messages are analyzed on-device — nothing ever leaves your phone.</string>
+    <string name="onboard_page2_title">How It Works</string>
+    <string name="onboard_page2_desc">SmishGuard uses machine learning to detect scam SMS in real-time across multiple languages.</string>
+    <string name="onboard_page3_title">Grant Permissions</string>
+    <string name="onboard_page3_desc">To protect you, SmishGuard needs access to the following. All data stays on your device.</string>
+    <string name="onboard_feature_1">Real-time SMS scanning with instant alerts</string>
+    <string name="onboard_feature_2">100% on-device — your messages never leave your phone</string>
+    <string name="onboard_feature_3">ML-powered detection with 99%+ accuracy</string>
+    <string name="onboard_page2_f1">🇹🇿 Swahili · 🇬🇧 English · 🇫🇷 French detection</string>
+    <string name="onboard_page2_f2">Contact name resolution for known senders</string>
+    <string name="onboard_page2_f3">Automatic quarantine for high-confidence threats</string>
+    <string name="onboard_page3_f1">📱 SMS Access — to scan incoming messages</string>
+    <string name="onboard_page3_f2">👤 Contacts — to show sender names</string>
+    <string name="onboard_page3_f3">🔔 Notifications — to alert you of threats</string>
+    <string name="onboard_cta">Get Started</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_skip">Skip</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_protection">PROTECTION</string>
+    <string name="settings_section_security">SECURITY</string>
+    <string name="settings_section_notif">NOTIFICATIONS</string>
+    <string name="settings_section_appearance">APPEARANCE</string>
+    <string name="settings_section_privacy">PRIVACY</string>
+    <string name="settings_section_tools">TOOLS</string>
+    <string name="settings_section_data">DATA &amp; INFO</string>
+    <string name="settings_protection">Real-time Protection</string>
+    <string name="settings_protection_desc">Automatically scan incoming SMS messages</string>
+    <string name="settings_autostart">Start on Boot</string>
+    <string name="settings_autostart_desc">Resume protection after device restart</string>
+    <string name="settings_threat_alerts">Threat Alerts</string>
+    <string name="settings_safe_alerts">Safe Notifications</string>
+    <string name="settings_auto_quarantine">Auto-quarantine</string>
+    <string name="settings_auto_quarantine_desc">Automatically quarantine messages with ≥90% threat confidence</string>
+    <string name="settings_biometric">App Lock</string>
+    <string name="settings_biometric_desc">Require fingerprint or PIN to open SmishGuard</string>
+    <string name="settings_auto_delete">Auto-delete History</string>
+    <string name="settings_auto_delete_desc">Automatically remove old scan records</string>
+    <string name="settings_auto_delete_title">Auto-delete After</string>
+    <string name="settings_clear_history">Clear All History</string>
+    <string name="settings_statistics">📊 Statistics Dashboard</string>
+    <string name="settings_education">📚 Scam Awareness Guide</string>
+    <string name="settings_about">ℹ️ About SmishGuard</string>
+    <string name="settings_dark_mode_system">Follow system</string>
+    <string name="settings_dark_mode_on">Always on</string>
+    <string name="settings_dark_mode_off">Always off</string>
+    <string name="settings_clear_desc">Remove all scanned message history</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search messages…</string>
+    <string name="search_no_results">No messages found</string>
+
+    <!-- Dark mode dialog -->
+    <string name="dark_mode_title">Choose Theme</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Statistics</string>
+    <string name="stats_overview">OVERVIEW</string>
+    <string name="stats_total_scanned">Total Scanned</string>
+    <string name="stats_threats">Threats Detected</string>
+    <string name="stats_safe">Safe Messages</string>
+    <string name="stats_quarantined">Quarantined</string>
+    <string name="stats_distribution">SCAN DISTRIBUTION</string>
+    <string name="stats_weekly_activity">WEEKLY ACTIVITY</string>
+    <string name="stats_languages">LANGUAGE BREAKDOWN</string>
+
+    <!-- Education -->
+    <string name="education_title">Scam Awareness</string>
+
+</resources>
